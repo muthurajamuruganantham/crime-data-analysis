@@ -1,0 +1,4 @@
+# Ignore data files and Jupyter notebook checkpoints
+*.csv
+*.parquet
+*.ipynb_checkpoints

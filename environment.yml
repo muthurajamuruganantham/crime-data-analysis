@@ -1,0 +1,33 @@
+name: bigdata
+channels:
+  - conda-forge
+dependencies:
+  # core
+  - python=3.10
+  - pip
+
+  # notebooks
+  - jupyter
+  - ipykernel
+
+  # data / ML utilities
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - pyarrow
+  - pyyaml
+
+  # visualization (local quick plots; Tableau is separate)
+  - matplotlib
+
+  # testing / quality
+  - pytest
+
+  # Java (optional but helps reproducibility; OK even if you installed via apt)
+  - openjdk=17
+
+  # pip-only deps
+  - pip:
+      - pyspark==3.5.1
+      - py4j
